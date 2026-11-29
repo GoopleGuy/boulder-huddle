@@ -1,12 +1,38 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T21:47:26.276Z",
+  "generatedAt": "2026-11-29T03:05:34.411Z",
   "slates": [
     {
       "start": "2026-11-24",
       "end": "2026-11-30",
       "signature": "79a72dae52be46d7811245e7c218a69c672d2d60f00af1ad2be1f03704e80713",
       "rows": [
+        {
+          "network": "FOX",
+          "call": "KDVR",
+          "day": "2026-11-29",
+          "minute": 660,
+          "teams": [
+            "Atlanta Falcons",
+            "Minnesota Vikings"
+          ],
+          "title": "Atlanta Falcons at Minnesota Vikings",
+          "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-11-29",
+          "checkedAt": "2026-11-29T03:04:34.443Z"
+        },
+        {
+          "network": "FOX",
+          "call": "KDVR",
+          "day": "2026-11-29",
+          "minute": 865,
+          "teams": [
+            "Seattle Seahawks",
+            "San Francisco 49ers"
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers",
+          "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-11-29",
+          "checkedAt": "2026-11-29T03:04:34.443Z"
+        },
         {
           "network": "ABC",
           "call": "KMGH",
@@ -32,32 +58,6 @@
           "title": "New Orleans Saints at Cincinnati Bengals",
           "url": "https://www.tvpassport.com/tv-listings/stations/cbs-kcnc-denver-co/1566/2026-11-29",
           "checkedAt": "2026-11-28T21:47:25.375Z"
-        },
-        {
-          "network": "FOX",
-          "call": "KDVR",
-          "day": "2026-11-29",
-          "minute": 660,
-          "teams": [
-            "Atlanta Falcons",
-            "Minnesota Vikings"
-          ],
-          "title": "Atlanta Falcons at Minnesota Vikings",
-          "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-11-29",
-          "checkedAt": "2026-11-28T21:47:25.337Z"
-        },
-        {
-          "network": "FOX",
-          "call": "KDVR",
-          "day": "2026-11-29",
-          "minute": 865,
-          "teams": [
-            "Seattle Seahawks",
-            "San Francisco 49ers"
-          ],
-          "title": "Seattle Seahawks at San Francisco 49ers",
-          "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-11-29",
-          "checkedAt": "2026-11-28T21:47:25.337Z"
         },
         {
           "network": "NBC",
@@ -113,6 +113,197 @@
         }
       ],
       "programPages": [
+        {
+          "call": "KDVR",
+          "network": "FOX",
+          "callsign": "KDVR-HD",
+          "day": "2026-11-29",
+          "timeZone": "America/Denver",
+          "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-11-29",
+          "checkedAt": "2026-11-29T03:04:34.443Z",
+          "programs": [
+            {
+              "minute": 360,
+              "duration": 60,
+              "title": "FOX 31 Morning News at 6:00am",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 420,
+              "duration": 60,
+              "title": "FOX 31 Morning News at 7:00am",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 480,
+              "duration": 60,
+              "title": "FOX News Sunday",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 540,
+              "duration": 60,
+              "title": "FOX NFL Kickoff",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 600,
+              "duration": 60,
+              "title": "FOX NFL Sunday",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 660,
+              "duration": 205,
+              "title": "NFL Football",
+              "teams": [
+                "Atlanta Falcons",
+                "Minnesota Vikings"
+              ]
+            },
+            {
+              "minute": 865,
+              "duration": 185,
+              "title": "NFL Football",
+              "teams": [
+                "Seattle Seahawks",
+                "San Francisco 49ers"
+              ]
+            },
+            {
+              "minute": 1050,
+              "duration": 30,
+              "title": "The OT",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1080,
+              "duration": 30,
+              "title": "Fox 31 News at 5pm",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1110,
+              "duration": 30,
+              "title": "FOX31 News at 5:30pm",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1140,
+              "duration": 31,
+              "title": "The Simpsons",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1171,
+              "duration": 31,
+              "title": "Animal Control",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1202,
+              "duration": 29,
+              "title": "Universal Basic Guys",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1231,
+              "duration": 29,
+              "title": "Grimsburg",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1260,
+              "duration": 30,
+              "title": "FOX 31 Denver News at 9:00pm",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1290,
+              "duration": 30,
+              "title": "FOX31 Denver News at 9:30 PM",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1320,
+              "duration": 30,
+              "title": "FOX 31 Denver News at 10pm",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1350,
+              "duration": 30,
+              "title": "FOX 31 Sports Zone",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1380,
+              "duration": 30,
+              "title": "In Depth With Graham Bensinger",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1410,
+              "duration": 30,
+              "title": "Game Time With Boomer Esiason",
+              "teams": [
+                "",
+                ""
+              ]
+            }
+          ]
+        },
         {
           "call": "KCNC",
           "network": "CBS",
@@ -944,197 +1135,6 @@
               "minute": 1410,
               "duration": 30,
               "title": "Protect Your Family From Identity Theft",
-              "teams": [
-                "",
-                ""
-              ]
-            }
-          ]
-        },
-        {
-          "call": "KDVR",
-          "network": "FOX",
-          "callsign": "KDVR-HD",
-          "day": "2026-11-29",
-          "timeZone": "America/Denver",
-          "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-11-29",
-          "checkedAt": "2026-11-28T21:47:25.337Z",
-          "programs": [
-            {
-              "minute": 360,
-              "duration": 60,
-              "title": "FOX 31 Morning News at 6:00am",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 420,
-              "duration": 60,
-              "title": "FOX 31 Morning News at 7:00am",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 480,
-              "duration": 60,
-              "title": "FOX News Sunday",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 540,
-              "duration": 60,
-              "title": "FOX NFL Kickoff",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 600,
-              "duration": 60,
-              "title": "FOX NFL Sunday",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 660,
-              "duration": 205,
-              "title": "NFL Football",
-              "teams": [
-                "Atlanta Falcons",
-                "Minnesota Vikings"
-              ]
-            },
-            {
-              "minute": 865,
-              "duration": 185,
-              "title": "NFL Football",
-              "teams": [
-                "Seattle Seahawks",
-                "San Francisco 49ers"
-              ]
-            },
-            {
-              "minute": 1050,
-              "duration": 30,
-              "title": "The OT",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1080,
-              "duration": 30,
-              "title": "Fox 31 News at 5pm",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1110,
-              "duration": 30,
-              "title": "FOX31 News at 5:30pm",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1140,
-              "duration": 31,
-              "title": "The Simpsons",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1171,
-              "duration": 31,
-              "title": "Animal Control",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1202,
-              "duration": 29,
-              "title": "Universal Basic Guys",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1231,
-              "duration": 29,
-              "title": "Grimsburg",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1260,
-              "duration": 30,
-              "title": "FOX 31 Denver News at 9:00pm",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1290,
-              "duration": 30,
-              "title": "FOX31 Denver News at 9:30 PM",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1320,
-              "duration": 30,
-              "title": "FOX 31 Denver News at 10pm",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1350,
-              "duration": 30,
-              "title": "FOX 31 Sports Zone",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1380,
-              "duration": 30,
-              "title": "In Depth With Graham Bensinger",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1410,
-              "duration": 30,
-              "title": "Game Time With Boomer Esiason",
               "teams": [
                 "",
                 ""
@@ -1990,24 +1990,8 @@
           ]
         }
       ],
-      "successfulPages": 4,
+      "successfulPages": 1,
       "diagnostics": [
-        {
-          "call": "KUSA",
-          "day": "2026-11-29",
-          "status": 200,
-          "parsed": 1,
-          "programs": 16,
-          "via": "direct"
-        },
-        {
-          "call": "KMGH",
-          "day": "2026-11-30",
-          "status": 200,
-          "parsed": 0,
-          "programs": 22,
-          "via": "direct"
-        },
         {
           "call": "KDVR",
           "day": "2026-11-29",
@@ -2017,68 +2001,54 @@
           "via": "direct"
         },
         {
-          "call": "KCNC",
-          "day": "2026-11-29",
-          "status": 200,
-          "parsed": 1,
-          "programs": 20,
-          "via": "direct"
+          "call": "KMGH",
+          "day": "2026-11-30",
+          "error": "TimeoutError"
         },
         {
           "call": "KUSA",
-          "day": "2026-11-27",
-          "status": 200,
-          "parsed": 0,
-          "programs": 18,
-          "via": "direct"
+          "day": "2026-11-29",
+          "error": "TimeoutError"
+        },
+        {
+          "call": "KCNC",
+          "day": "2026-11-29",
+          "error": "TimeoutError"
         },
         {
           "call": "KMGH",
           "day": "2026-11-27",
-          "status": 200,
-          "parsed": 1,
-          "programs": 13,
-          "via": "direct"
+          "error": "TimeoutError"
+        },
+        {
+          "call": "KUSA",
+          "day": "2026-11-27",
+          "error": "TimeoutError"
         },
         {
           "call": "KDVR",
           "day": "2026-11-27",
-          "status": 200,
-          "parsed": 0,
-          "programs": 16,
-          "via": "direct"
+          "error": "TimeoutError"
         },
         {
           "call": "KCNC",
           "day": "2026-11-27",
-          "status": 200,
-          "parsed": 0,
-          "programs": 20,
-          "via": "direct"
+          "error": "TimeoutError"
         },
         {
           "call": "KUSA",
           "day": "2026-11-26",
-          "status": 200,
-          "parsed": 0,
-          "programs": 0,
-          "via": "direct"
+          "error": "TimeoutError"
         },
         {
           "call": "KDVR",
           "day": "2026-11-26",
-          "status": 200,
-          "parsed": 0,
-          "programs": 0,
-          "via": "direct"
+          "error": "TimeoutError"
         },
         {
           "call": "KCNC",
           "day": "2026-11-26",
-          "status": 200,
-          "parsed": 0,
-          "programs": 0,
-          "via": "direct"
+          "error": "TimeoutError"
         }
       ],
       "checkedAt": "2026-11-27T23:45:17.054Z"
@@ -3048,47 +3018,32 @@
           ]
         }
       ],
-      "successfulPages": 4,
+      "successfulPages": 0,
       "diagnostics": [
         {
           "call": "KMGH",
           "day": "2026-12-07",
-          "status": 200,
-          "parsed": 1,
-          "programs": 21,
-          "via": "direct"
-        },
-        {
-          "call": "KDVR",
-          "day": "2026-12-06",
-          "status": 200,
-          "parsed": 1,
-          "programs": 24,
-          "via": "direct"
-        },
-        {
-          "call": "KUSA",
-          "day": "2026-12-06",
-          "status": 200,
-          "parsed": 1,
-          "programs": 15,
-          "via": "direct"
+          "error": "Unconfirmed listing timezone"
         },
         {
           "call": "KMGH",
           "day": "2026-12-06",
-          "status": 200,
-          "parsed": 0,
-          "programs": 16,
-          "via": "direct"
+          "error": "TimeoutError"
+        },
+        {
+          "call": "KUSA",
+          "day": "2026-12-06",
+          "error": "TimeoutError"
+        },
+        {
+          "call": "KDVR",
+          "day": "2026-12-06",
+          "error": "TimeoutError"
         },
         {
           "call": "KCNC",
           "day": "2026-12-06",
-          "status": 200,
-          "parsed": 2,
-          "programs": 17,
-          "via": "direct"
+          "error": "TimeoutError"
         }
       ],
       "checkedAt": "2026-11-28T21:47:26.081Z"
