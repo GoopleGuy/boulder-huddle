@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T18:27:03.798Z",
+  "generatedAt": "2026-12-05T01:24:51.829Z",
   "slates": [
     {
       "start": "2026-12-01",
@@ -18,7 +18,7 @@
           ],
           "title": "Cincinnati Bengals at Cleveland Browns",
           "url": "https://www.tvpassport.com/tv-listings/stations/cbs-kcnc-denver-co/1566/2026-12-06",
-          "checkedAt": "2026-12-04T18:27:03.277Z"
+          "checkedAt": "2026-12-05T01:24:51.399Z"
         },
         {
           "network": "CBS",
@@ -31,33 +31,7 @@
           ],
           "title": "Buffalo Bills at New England Patriots",
           "url": "https://www.tvpassport.com/tv-listings/stations/cbs-kcnc-denver-co/1566/2026-12-06",
-          "checkedAt": "2026-12-04T18:27:03.277Z"
-        },
-        {
-          "network": "ABC",
-          "call": "KMGH",
-          "day": "2026-12-07",
-          "minute": 1095,
-          "teams": [
-            "Dallas Cowboys",
-            "Seattle Seahawks"
-          ],
-          "title": "Dallas Cowboys at Seattle Seahawks",
-          "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2026-12-07",
-          "checkedAt": "2026-12-04T18:27:03.231Z"
-        },
-        {
-          "network": "FOX",
-          "call": "KDVR",
-          "day": "2026-12-06",
-          "minute": 840,
-          "teams": [
-            "Miami Dolphins",
-            "Denver Broncos"
-          ],
-          "title": "Miami Dolphins at Denver Broncos",
-          "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-12-06",
-          "checkedAt": "2026-12-04T18:27:03.165Z"
+          "checkedAt": "2026-12-05T01:24:51.399Z"
         },
         {
           "network": "NBC",
@@ -70,7 +44,33 @@
           ],
           "title": "Houston Texans at Pittsburgh Steelers",
           "url": "https://www.tvpassport.com/tv-listings/stations/nbc-kusa-denver-co/1569/2026-12-06",
-          "checkedAt": "2026-12-04T18:27:03.013Z"
+          "checkedAt": "2026-12-05T01:24:51.342Z"
+        },
+        {
+          "network": "FOX",
+          "call": "KDVR",
+          "day": "2026-12-06",
+          "minute": 840,
+          "teams": [
+            "Miami Dolphins",
+            "Denver Broncos"
+          ],
+          "title": "Miami Dolphins at Denver Broncos",
+          "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-12-06",
+          "checkedAt": "2026-12-05T01:24:51.244Z"
+        },
+        {
+          "network": "ABC",
+          "call": "KMGH",
+          "day": "2026-12-07",
+          "minute": 1095,
+          "teams": [
+            "Dallas Cowboys",
+            "Seattle Seahawks"
+          ],
+          "title": "Dallas Cowboys at Seattle Seahawks",
+          "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2026-12-07",
+          "checkedAt": "2026-12-05T01:24:51.183Z"
         }
       ],
       "programPages": [
@@ -81,7 +81,7 @@
           "day": "2026-12-06",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/cbs-kcnc-denver-co/1566/2026-12-06",
-          "checkedAt": "2026-12-04T18:27:03.277Z",
+          "checkedAt": "2026-12-05T01:24:51.399Z",
           "programs": [
             {
               "minute": 360,
@@ -239,18 +239,18 @@
           ]
         },
         {
-          "call": "KMGH",
-          "network": "ABC",
-          "callsign": "KMGH-HD",
-          "day": "2026-12-07",
+          "call": "KUSA",
+          "network": "NBC",
+          "callsign": "KUSA",
+          "day": "2026-12-06",
           "timeZone": "America/Denver",
-          "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2026-12-07",
-          "checkedAt": "2026-12-04T18:27:03.231Z",
+          "url": "https://www.tvpassport.com/tv-listings/stations/nbc-kusa-denver-co/1569/2026-12-06",
+          "checkedAt": "2026-12-05T01:24:51.342Z",
           "programs": [
             {
               "minute": 360,
               "duration": 60,
-              "title": "Denver7 News at 6AM",
+              "title": "Sunday Today With Willie Geist",
               "teams": [
                 "",
                 ""
@@ -259,7 +259,7 @@
             {
               "minute": 420,
               "duration": 120,
-              "title": "Good Morning America",
+              "title": "9News at 7AM Sunday",
               "teams": [
                 "",
                 ""
@@ -268,7 +268,153 @@
             {
               "minute": 540,
               "duration": 60,
-              "title": "Live with Kelly and Mark",
+              "title": "Broncos Game Day Live",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 600,
+              "duration": 90,
+              "title": "World Aquatics Swimming",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 690,
+              "duration": 180,
+              "title": "PGA Tour Golf",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 870,
+              "duration": 90,
+              "title": "ISU Grand Prix of Figure Skating",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 960,
+              "duration": 30,
+              "title": "Colorado Money Matters",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 990,
+              "duration": 30,
+              "title": "NBC Nightly News With Tom Llamas",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1020,
+              "duration": 75,
+              "title": "Football Night in America",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1095,
+              "duration": 195,
+              "title": "NFL Football",
+              "teams": [
+                "Houston Texans",
+                "Pittsburgh Steelers"
+              ]
+            },
+            {
+              "minute": 1290,
+              "duration": 30,
+              "title": "9News at 9:30PM Special Edition",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1320,
+              "duration": 30,
+              "title": "9News at 10PM",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1350,
+              "duration": 30,
+              "title": "9News at 10:30PM",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1380,
+              "duration": 60,
+              "title": "Meet the Press",
+              "teams": [
+                "",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "call": "KMGH",
+          "network": "ABC",
+          "callsign": "KMGH-HD",
+          "day": "2026-12-06",
+          "timeZone": "America/Denver",
+          "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2026-12-06",
+          "checkedAt": "2026-12-05T01:24:51.292Z",
+          "programs": [
+            {
+              "minute": 360,
+              "duration": 60,
+              "title": "Good Morning America",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 420,
+              "duration": 60,
+              "title": "Denver7 News Sunday at 7AM",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 480,
+              "duration": 60,
+              "title": "This Week With George Stephanopoulos",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 540,
+              "duration": 60,
+              "title": "Denver7 News Sunday at 9AM",
               "teams": [
                 "",
                 ""
@@ -277,7 +423,7 @@
             {
               "minute": 600,
               "duration": 60,
-              "title": "The View",
+              "title": "CFP Selection Show",
               "teams": [
                 "",
                 ""
@@ -285,35 +431,8 @@
             },
             {
               "minute": 660,
-              "duration": 35,
-              "title": "Denver7 News at 11AM",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 695,
-              "duration": 25,
-              "title": "Mile High Living",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 720,
-              "duration": 60,
-              "title": "GMA3",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 780,
-              "duration": 60,
-              "title": "General Hospital",
+              "duration": 180,
+              "title": "2026 World Champions Cup",
               "teams": [
                 "",
                 ""
@@ -321,44 +440,26 @@
             },
             {
               "minute": 840,
-              "duration": 30,
-              "title": "The Champion's Edge with Bonnie Bernstein",
+              "duration": 120,
+              "title": "Women's College Basketball",
               "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 870,
-              "duration": 30,
-              "title": "Scripps News",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 900,
-              "duration": 30,
-              "title": "Family Feud",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 930,
-              "duration": 30,
-              "title": "Family Feud",
-              "teams": [
-                "",
-                ""
+                "Oklahoma State",
+                "South Carolina"
               ]
             },
             {
               "minute": 960,
-              "duration": 60,
-              "title": "Denver7 News at 4PM",
+              "duration": 30,
+              "title": "Colorado Money Matters",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 990,
+              "duration": 30,
+              "title": "ABC World News Tonight With David Muir",
               "teams": [
                 "",
                 ""
@@ -376,7 +477,7 @@
             {
               "minute": 1050,
               "duration": 30,
-              "title": "ABC World News Tonight With David Muir",
+              "title": "Paid Programming",
               "teams": [
                 "",
                 ""
@@ -384,26 +485,17 @@
             },
             {
               "minute": 1080,
-              "duration": 15,
-              "title": "Monday Night Kickoff",
+              "duration": 62,
+              "title": "America's Funniest Home Videos",
               "teams": [
                 "",
                 ""
               ]
             },
             {
-              "minute": 1095,
-              "duration": 180,
-              "title": "NFL Football",
-              "teams": [
-                "Dallas Cowboys",
-                "Seattle Seahawks"
-              ]
-            },
-            {
-              "minute": 1275,
-              "duration": 45,
-              "title": "Denver 7 News: Postgame",
+              "minute": 1142,
+              "duration": 178,
+              "title": "Movie",
               "teams": [
                 "",
                 ""
@@ -420,17 +512,17 @@
             },
             {
               "minute": 1355,
-              "duration": 62,
-              "title": "Jimmy Kimmel Live!",
+              "duration": 25,
+              "title": "Denver7 News at 10PM Late",
               "teams": [
                 "",
                 ""
               ]
             },
             {
-              "minute": 1417,
-              "duration": 29,
-              "title": "Nightline",
+              "minute": 1380,
+              "duration": 60,
+              "title": "The Rookie",
               "teams": [
                 "",
                 ""
@@ -445,7 +537,7 @@
           "day": "2026-12-06",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-12-06",
-          "checkedAt": "2026-12-04T18:27:03.165Z",
+          "checkedAt": "2026-12-05T01:24:51.244Z",
           "programs": [
             {
               "minute": 360,
@@ -660,15 +752,15 @@
           "call": "KMGH",
           "network": "ABC",
           "callsign": "KMGH-HD",
-          "day": "2026-12-06",
+          "day": "2026-12-07",
           "timeZone": "America/Denver",
-          "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2026-12-06",
-          "checkedAt": "2026-12-04T18:27:03.070Z",
+          "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2026-12-07",
+          "checkedAt": "2026-12-05T01:24:51.183Z",
           "programs": [
             {
               "minute": 360,
               "duration": 60,
-              "title": "Good Morning America",
+              "title": "Denver7 News at 6AM",
               "teams": [
                 "",
                 ""
@@ -676,17 +768,8 @@
             },
             {
               "minute": 420,
-              "duration": 60,
-              "title": "Denver7 News Sunday at 7AM",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 480,
-              "duration": 60,
-              "title": "This Week With George Stephanopoulos",
+              "duration": 120,
+              "title": "Good Morning America",
               "teams": [
                 "",
                 ""
@@ -695,7 +778,7 @@
             {
               "minute": 540,
               "duration": 60,
-              "title": "Denver7 News Sunday at 9AM",
+              "title": "Live with Kelly and Mark",
               "teams": [
                 "",
                 ""
@@ -704,7 +787,7 @@
             {
               "minute": 600,
               "duration": 60,
-              "title": "CFP Selection Show",
+              "title": "The View",
               "teams": [
                 "",
                 ""
@@ -712,8 +795,35 @@
             },
             {
               "minute": 660,
-              "duration": 180,
-              "title": "2026 World Champions Cup",
+              "duration": 35,
+              "title": "Denver7 News at 11AM",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 695,
+              "duration": 25,
+              "title": "Mile High Living",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 720,
+              "duration": 60,
+              "title": "GMA3",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 780,
+              "duration": 60,
+              "title": "General Hospital",
               "teams": [
                 "",
                 ""
@@ -721,26 +831,44 @@
             },
             {
               "minute": 840,
-              "duration": 120,
-              "title": "Women's College Basketball",
-              "teams": [
-                "Oklahoma State",
-                "South Carolina"
-              ]
-            },
-            {
-              "minute": 960,
               "duration": 30,
-              "title": "Colorado Money Matters",
+              "title": "The Champion's Edge with Bonnie Bernstein",
               "teams": [
                 "",
                 ""
               ]
             },
             {
-              "minute": 990,
+              "minute": 870,
               "duration": 30,
-              "title": "ABC World News Tonight With David Muir",
+              "title": "Scripps News",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 900,
+              "duration": 30,
+              "title": "Family Feud",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 930,
+              "duration": 30,
+              "title": "Family Feud",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 960,
+              "duration": 60,
+              "title": "Denver7 News at 4PM",
               "teams": [
                 "",
                 ""
@@ -758,7 +886,7 @@
             {
               "minute": 1050,
               "duration": 30,
-              "title": "Paid Programming",
+              "title": "ABC World News Tonight With David Muir",
               "teams": [
                 "",
                 ""
@@ -766,17 +894,26 @@
             },
             {
               "minute": 1080,
-              "duration": 62,
-              "title": "America's Funniest Home Videos",
+              "duration": 15,
+              "title": "Monday Night Kickoff",
               "teams": [
                 "",
                 ""
               ]
             },
             {
-              "minute": 1142,
-              "duration": 178,
-              "title": "Movie",
+              "minute": 1095,
+              "duration": 180,
+              "title": "NFL Football",
+              "teams": [
+                "Dallas Cowboys",
+                "Seattle Seahawks"
+              ]
+            },
+            {
+              "minute": 1275,
+              "duration": 45,
+              "title": "Denver 7 News: Postgame",
               "teams": [
                 "",
                 ""
@@ -793,154 +930,17 @@
             },
             {
               "minute": 1355,
-              "duration": 25,
-              "title": "Denver7 News at 10PM Late",
+              "duration": 62,
+              "title": "Jimmy Kimmel Live!",
               "teams": [
                 "",
                 ""
               ]
             },
             {
-              "minute": 1380,
-              "duration": 60,
-              "title": "The Rookie",
-              "teams": [
-                "",
-                ""
-              ]
-            }
-          ]
-        },
-        {
-          "call": "KUSA",
-          "network": "NBC",
-          "callsign": "KUSA",
-          "day": "2026-12-06",
-          "timeZone": "America/Denver",
-          "url": "https://www.tvpassport.com/tv-listings/stations/nbc-kusa-denver-co/1569/2026-12-06",
-          "checkedAt": "2026-12-04T18:27:03.013Z",
-          "programs": [
-            {
-              "minute": 360,
-              "duration": 60,
-              "title": "Sunday Today With Willie Geist",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 420,
-              "duration": 120,
-              "title": "9News at 7AM Sunday",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 540,
-              "duration": 60,
-              "title": "Broncos Game Day Live",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 600,
-              "duration": 90,
-              "title": "World Aquatics Swimming",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 690,
-              "duration": 180,
-              "title": "PGA Tour Golf",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 870,
-              "duration": 90,
-              "title": "ISU Grand Prix of Figure Skating",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 960,
-              "duration": 30,
-              "title": "Colorado Money Matters",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 990,
-              "duration": 30,
-              "title": "NBC Nightly News With Tom Llamas",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1020,
-              "duration": 75,
-              "title": "Football Night in America",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1095,
-              "duration": 195,
-              "title": "NFL Football",
-              "teams": [
-                "Houston Texans",
-                "Pittsburgh Steelers"
-              ]
-            },
-            {
-              "minute": 1290,
-              "duration": 30,
-              "title": "9News at 9:30PM Special Edition",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1320,
-              "duration": 30,
-              "title": "9News at 10PM",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1350,
-              "duration": 30,
-              "title": "9News at 10:30PM",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1380,
-              "duration": 60,
-              "title": "Meet the Press",
+              "minute": 1417,
+              "duration": 29,
+              "title": "Nightline",
               "teams": [
                 "",
                 ""
@@ -952,19 +952,11 @@
       "successfulPages": 4,
       "diagnostics": [
         {
-          "call": "KUSA",
-          "day": "2026-12-06",
+          "call": "KMGH",
+          "day": "2026-12-07",
           "status": 200,
           "parsed": 1,
-          "programs": 14,
-          "via": "direct"
-        },
-        {
-          "call": "KMGH",
-          "day": "2026-12-06",
-          "status": 200,
-          "parsed": 0,
-          "programs": 16,
+          "programs": 21,
           "via": "direct"
         },
         {
@@ -977,10 +969,18 @@
         },
         {
           "call": "KMGH",
-          "day": "2026-12-07",
+          "day": "2026-12-06",
+          "status": 200,
+          "parsed": 0,
+          "programs": 16,
+          "via": "direct"
+        },
+        {
+          "call": "KUSA",
+          "day": "2026-12-06",
           "status": 200,
           "parsed": 1,
-          "programs": 21,
+          "programs": 14,
           "via": "direct"
         },
         {
@@ -992,7 +992,7 @@
           "via": "direct"
         }
       ],
-      "checkedAt": "2026-12-04T18:27:03.013Z"
+      "checkedAt": "2026-12-05T01:24:51.183Z"
     },
     {
       "start": "2026-12-08",
@@ -1010,7 +1010,7 @@
           ],
           "title": "Denver Broncos at New York Jets",
           "url": "https://www.tvpassport.com/tv-listings/stations/cbs-kcnc-denver-co/1566/2026-12-13",
-          "checkedAt": "2026-12-04T18:27:03.788Z"
+          "checkedAt": "2026-12-05T01:24:51.820Z"
         },
         {
           "network": "FOX",
@@ -1023,7 +1023,7 @@
           ],
           "title": "Kansas City Chiefs at Cincinnati Bengals",
           "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-12-13",
-          "checkedAt": "2026-12-04T18:27:03.707Z"
+          "checkedAt": "2026-12-05T01:24:51.718Z"
         },
         {
           "network": "FOX",
@@ -1036,7 +1036,7 @@
           ],
           "title": "Los Angeles Rams at San Francisco 49ers",
           "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-12-13",
-          "checkedAt": "2026-12-04T18:27:03.707Z"
+          "checkedAt": "2026-12-05T01:24:51.718Z"
         },
         {
           "network": "NBC",
@@ -1049,7 +1049,7 @@
           ],
           "title": "Buffalo Bills at Green Bay Packers",
           "url": "https://www.tvpassport.com/tv-listings/stations/nbc-kusa-denver-co/1569/2026-12-13",
-          "checkedAt": "2026-12-04T18:27:03.572Z"
+          "checkedAt": "2026-12-05T01:24:51.632Z"
         }
       ],
       "programPages": [
@@ -1060,7 +1060,7 @@
           "day": "2026-12-13",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/cbs-kcnc-denver-co/1566/2026-12-13",
-          "checkedAt": "2026-12-04T18:27:03.788Z",
+          "checkedAt": "2026-12-05T01:24:51.820Z",
           "programs": [
             {
               "minute": 360,
@@ -1260,7 +1260,7 @@
           "day": "2026-12-14",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2026-12-14",
-          "checkedAt": "2026-12-04T18:27:03.755Z",
+          "checkedAt": "2026-12-05T01:24:51.761Z",
           "programs": [
             {
               "minute": 360,
@@ -1469,7 +1469,7 @@
           "day": "2026-12-13",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2026-12-13",
-          "checkedAt": "2026-12-04T18:27:03.707Z",
+          "checkedAt": "2026-12-05T01:24:51.718Z",
           "programs": [
             {
               "minute": 360,
@@ -1660,7 +1660,7 @@
           "day": "2026-12-13",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2026-12-13",
-          "checkedAt": "2026-12-04T18:27:03.637Z",
+          "checkedAt": "2026-12-05T01:24:51.670Z",
           "programs": [
             {
               "minute": 360,
@@ -1851,7 +1851,7 @@
           "day": "2026-12-13",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/nbc-kusa-denver-co/1569/2026-12-13",
-          "checkedAt": "2026-12-04T18:27:03.572Z",
+          "checkedAt": "2026-12-05T01:24:51.632Z",
           "programs": [
             {
               "minute": 360,
@@ -1883,7 +1883,7 @@
             {
               "minute": 600,
               "duration": 90,
-              "title": "FIS Alpine Skiing",
+              "title": "FIS Freeski World Cup",
               "teams": [
                 "",
                 ""
@@ -2034,7 +2034,7 @@
           "via": "direct"
         }
       ],
-      "checkedAt": "2026-12-04T18:27:03.572Z"
+      "checkedAt": "2026-12-05T01:24:51.632Z"
     }
   ]
 }
