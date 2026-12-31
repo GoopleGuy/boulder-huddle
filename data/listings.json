@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T07:27:21.127Z",
+  "generatedAt": "2026-12-31T15:47:10.416Z",
   "slates": [
     {
       "start": "2026-12-29",
@@ -18,7 +18,7 @@
           ],
           "title": "Washington Commanders at Jacksonville Jaguars",
           "url": "https://www.tvpassport.com/tv-listings/stations/nbc-kusa-denver-co/1569/2027-01-02",
-          "checkedAt": "2026-12-31T07:27:20.732Z"
+          "checkedAt": "2026-12-31T15:47:10.065Z"
         },
         {
           "network": "FOX",
@@ -31,7 +31,7 @@
           ],
           "title": "New York Giants at Dallas Cowboys",
           "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2027-01-03",
-          "checkedAt": "2026-12-31T07:27:20.715Z"
+          "checkedAt": "2026-12-31T15:47:10.014Z"
         },
         {
           "network": "FOX",
@@ -44,7 +44,7 @@
           ],
           "title": "Detroit Lions at Chicago Bears",
           "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2027-01-03",
-          "checkedAt": "2026-12-31T07:27:20.715Z"
+          "checkedAt": "2026-12-31T15:47:10.014Z"
         },
         {
           "network": "CBS",
@@ -57,7 +57,7 @@
           ],
           "title": "Buffalo Bills at Miami Dolphins",
           "url": "https://www.tvpassport.com/tv-listings/stations/cbs-kcnc-denver-co/1566/2027-01-03",
-          "checkedAt": "2026-12-31T07:27:20.656Z"
+          "checkedAt": "2026-12-31T15:47:09.964Z"
         },
         {
           "network": "NBC",
@@ -70,7 +70,7 @@
           ],
           "title": "Denver Broncos at New England Patriots",
           "url": "https://www.tvpassport.com/tv-listings/stations/nbc-kusa-denver-co/1569/2027-01-03",
-          "checkedAt": "2026-12-31T07:27:20.620Z"
+          "checkedAt": "2026-12-31T15:47:09.902Z"
         }
       ],
       "programPages": [
@@ -81,7 +81,7 @@
           "day": "2027-01-02",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/nbc-kusa-denver-co/1569/2027-01-02",
-          "checkedAt": "2026-12-31T07:27:20.732Z",
+          "checkedAt": "2026-12-31T15:47:10.065Z",
           "programs": [
             {
               "minute": 330,
@@ -227,7 +227,7 @@
           "day": "2027-01-03",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2027-01-03",
-          "checkedAt": "2026-12-31T07:27:20.715Z",
+          "checkedAt": "2026-12-31T15:47:10.014Z",
           "programs": [
             {
               "minute": 360,
@@ -400,7 +400,7 @@
           "day": "2027-01-03",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/cbs-kcnc-denver-co/1566/2027-01-03",
-          "checkedAt": "2026-12-31T07:27:20.656Z",
+          "checkedAt": "2026-12-31T15:47:09.964Z",
           "programs": [
             {
               "minute": 360,
@@ -591,7 +591,7 @@
           "day": "2027-01-03",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/nbc-kusa-denver-co/1569/2027-01-03",
-          "checkedAt": "2026-12-31T07:27:20.620Z",
+          "checkedAt": "2026-12-31T15:47:09.902Z",
           "programs": [
             {
               "minute": 360,
@@ -755,7 +755,7 @@
           "day": "2027-01-03",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2027-01-03",
-          "checkedAt": "2026-12-31T07:27:20.572Z",
+          "checkedAt": "2026-12-31T15:47:09.835Z",
           "programs": [
             {
               "minute": 360,
@@ -946,7 +946,7 @@
           "day": "2027-01-04",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2027-01-04",
-          "checkedAt": "2026-12-31T07:27:20.498Z",
+          "checkedAt": "2026-12-31T15:47:09.780Z",
           "programs": [
             {
               "minute": 360,
@@ -1209,7 +1209,7 @@
           "via": "direct"
         }
       ],
-      "checkedAt": "2026-12-31T07:27:20.498Z"
+      "checkedAt": "2026-12-31T15:47:09.780Z"
     },
     {
       "start": "2027-01-05",
@@ -1224,7 +1224,7 @@
           "day": "2027-01-09",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/nbc-kusa-denver-co/1569/2027-01-09",
-          "checkedAt": "2026-12-31T07:27:21.125Z",
+          "checkedAt": "2026-12-31T15:47:10.414Z",
           "programs": [
             {
               "minute": 300,
@@ -1400,213 +1400,13 @@
           ]
         },
         {
-          "call": "KDVR",
-          "network": "FOX",
-          "callsign": "KDVR-HD",
-          "day": "2027-01-09",
-          "timeZone": "America/Denver",
-          "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2027-01-09",
-          "checkedAt": "2026-12-31T07:27:21.070Z",
-          "programs": [
-            {
-              "minute": 360,
-              "duration": 60,
-              "title": "FOX 31 Morning News at 6:00am",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 420,
-              "duration": 60,
-              "title": "FOX 31 Morning News at 7:00am",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 480,
-              "duration": 60,
-              "title": "FOX 31 Morning News at 8:00am",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 540,
-              "duration": 60,
-              "title": "FOX 31 Morning News at 9:00am",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 600,
-              "duration": 120,
-              "title": "Women's College Basketball",
-              "teams": [
-                "Iowa",
-                "Minnesota"
-              ]
-            },
-            {
-              "minute": 720,
-              "duration": 120,
-              "title": "College Basketball",
-              "teams": [
-                "Oklahoma State",
-                "Iowa State"
-              ]
-            },
-            {
-              "minute": 840,
-              "duration": 30,
-              "title": "Paid Programming",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 870,
-              "duration": 30,
-              "title": "Paid Programming",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 900,
-              "duration": 30,
-              "title": "Invincible",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 930,
-              "duration": 30,
-              "title": "Pure Outdoors",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 960,
-              "duration": 60,
-              "title": "TMZ",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1020,
-              "duration": 30,
-              "title": "FOX 31 Denver News at 5:00pm",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1050,
-              "duration": 30,
-              "title": "FOX College Hoops Tip-Off",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1080,
-              "duration": 120,
-              "title": "College Basketball",
-              "teams": [
-                "Michigan State",
-                "UCLA"
-              ]
-            },
-            {
-              "minute": 1200,
-              "duration": 30,
-              "title": "Jeopardy!",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1230,
-              "duration": 30,
-              "title": "Wheel of Fortune",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1260,
-              "duration": 30,
-              "title": "FOX 31 Denver News at 9:00pm",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1290,
-              "duration": 30,
-              "title": "FOX31 Denver News at 9:30 PM",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1320,
-              "duration": 30,
-              "title": "FOX 31 Denver News at 10pm",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1350,
-              "duration": 30,
-              "title": "Orange and Blue Report",
-              "teams": [
-                "",
-                ""
-              ]
-            },
-            {
-              "minute": 1380,
-              "duration": 60,
-              "title": "99 to Beat",
-              "teams": [
-                "",
-                ""
-              ]
-            }
-          ]
-        },
-        {
           "call": "KCNC",
           "network": "CBS",
           "callsign": "KCNC-TV",
           "day": "2027-01-09",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/cbs-kcnc-denver-co/1566/2027-01-09",
-          "checkedAt": "2026-12-31T07:27:21.012Z",
+          "checkedAt": "2026-12-31T15:47:10.350Z",
           "programs": [
             {
               "minute": 300,
@@ -1782,13 +1582,213 @@
           ]
         },
         {
+          "call": "KDVR",
+          "network": "FOX",
+          "callsign": "KDVR-HD",
+          "day": "2027-01-09",
+          "timeZone": "America/Denver",
+          "url": "https://www.tvpassport.com/tv-listings/stations/fox-kdvr-denver-co-hd/6401/2027-01-09",
+          "checkedAt": "2026-12-31T15:47:10.283Z",
+          "programs": [
+            {
+              "minute": 360,
+              "duration": 60,
+              "title": "FOX 31 Morning News at 6:00am",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 420,
+              "duration": 60,
+              "title": "FOX 31 Morning News at 7:00am",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 480,
+              "duration": 60,
+              "title": "FOX 31 Morning News at 8:00am",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 540,
+              "duration": 60,
+              "title": "FOX 31 Morning News at 9:00am",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 600,
+              "duration": 120,
+              "title": "Women's College Basketball",
+              "teams": [
+                "Iowa",
+                "Minnesota"
+              ]
+            },
+            {
+              "minute": 720,
+              "duration": 120,
+              "title": "College Basketball",
+              "teams": [
+                "Oklahoma State",
+                "Iowa State"
+              ]
+            },
+            {
+              "minute": 840,
+              "duration": 30,
+              "title": "Colorado Money Matters",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 870,
+              "duration": 30,
+              "title": "Paid Programming",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 900,
+              "duration": 30,
+              "title": "Invincible",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 930,
+              "duration": 30,
+              "title": "Pure Outdoors",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 960,
+              "duration": 60,
+              "title": "TMZ",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1020,
+              "duration": 30,
+              "title": "FOX 31 Denver News at 5:00pm",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1050,
+              "duration": 30,
+              "title": "FOX College Hoops Tip-Off",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1080,
+              "duration": 120,
+              "title": "College Basketball",
+              "teams": [
+                "Michigan State",
+                "UCLA"
+              ]
+            },
+            {
+              "minute": 1200,
+              "duration": 30,
+              "title": "Jeopardy!",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1230,
+              "duration": 30,
+              "title": "Wheel of Fortune",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1260,
+              "duration": 30,
+              "title": "FOX 31 Denver News at 9:00pm",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1290,
+              "duration": 30,
+              "title": "FOX31 Denver News at 9:30 PM",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1320,
+              "duration": 30,
+              "title": "FOX 31 Denver News at 10pm",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1350,
+              "duration": 30,
+              "title": "Orange and Blue Report",
+              "teams": [
+                "",
+                ""
+              ]
+            },
+            {
+              "minute": 1380,
+              "duration": 60,
+              "title": "99 to Beat",
+              "teams": [
+                "",
+                ""
+              ]
+            }
+          ]
+        },
+        {
           "call": "KMGH",
           "network": "ABC",
           "callsign": "KMGH-HD",
           "day": "2027-01-09",
           "timeZone": "America/Denver",
           "url": "https://www.tvpassport.com/tv-listings/stations/abc-kmgh-denver-co-hd/5723/2027-01-09",
-          "checkedAt": "2026-12-31T07:27:20.945Z",
+          "checkedAt": "2026-12-31T15:47:10.214Z",
           "programs": [
             {
               "minute": 360,
@@ -1948,19 +1948,19 @@
           "via": "direct"
         },
         {
-          "call": "KCNC",
-          "day": "2027-01-09",
-          "status": 200,
-          "parsed": 0,
-          "programs": 19,
-          "via": "direct"
-        },
-        {
           "call": "KDVR",
           "day": "2027-01-09",
           "status": 200,
           "parsed": 0,
           "programs": 21,
+          "via": "direct"
+        },
+        {
+          "call": "KCNC",
+          "day": "2027-01-09",
+          "status": 200,
+          "parsed": 0,
+          "programs": 19,
           "via": "direct"
         },
         {
@@ -1972,7 +1972,7 @@
           "via": "direct"
         }
       ],
-      "checkedAt": "2026-12-31T07:27:20.945Z"
+      "checkedAt": "2026-12-31T15:47:10.214Z"
     }
   ]
 }
